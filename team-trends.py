@@ -17,11 +17,11 @@ sorted = merged.sort_values(by = "avg_viewers_millions", ascending = False)
 
 # counts the amount of times a winning team appears in the top 10 most watched superbowls
 pop_winners = sorted.head(15).groupby("Winner").size()
-# print(pop_winners)
+print(pop_winners)
 
 # counts the amount of times a losing team appears in the top 10 most watched superbowls
 pop_losers = sorted.head(15).groupby("Loser").size()
-# print(pop_losers)
+print(pop_losers)
 
 # number of times an mvp appears in the most popular superbowls
 pop_mvps = sorted.head(15).groupby("MVP").size()
@@ -46,7 +46,7 @@ pop_matchups = (
     .groupby("matchup_key")
     .size()
 )
-print(pop_matchups)
+# print(pop_matchups)
 
 # Plotting the score differences of superbowls ordered by viewership
 plt.bar(sorted["avg_viewers_millions"], sorted["differences"], color="#1f4e9c")
@@ -65,6 +65,6 @@ plt.bar(sorted["avg_viewers_millions"], sorted["Winner Pts"], color="#1f4e9c")
 plt.title("Winning Scores of Superbowls, from least to most watched",weight="bold", fontsize=16, loc="left")
 plt.xlabel("Viewership")
 plt.ylabel("Winning Points")
-# plt.show()
+plt.show()
 
 
