@@ -1,0 +1,245 @@
+year,brand,superbowl_ads_dot_com_url,funny,show_product_quickly,patriotic,celebrity,danger,animals,use_sex
+2018,Toyota,https://superbowl-ads.com/good-odds-toyota/,False,False,False,False,False,False,False
+2020,Bud Light,https://superbowl-ads.com/2020-bud-light-seltzer-inside-posts-brain/,True,True,False,True,True,False,False
+2006,Bud Light,https://superbowl-ads.com/2006-bud-light-bear-attack/,True,False,False,False,True,True,False
+2018,Hyundai,https://superbowl-ads.com/hope-detector-nfl-super-bowl-lii-hyundai/,False,True,False,False,False,False,False
+2003,Bud Light,https://superbowl-ads.com/2003-bud-light-hermit-crab/,True,True,False,False,True,True,True
+2020,Toyota,https://superbowl-ads.com/2020-toyota-go-places-with-cobie-smulders/,True,True,False,True,True,True,False
+2020,Coca-Cola,https://superbowl-ads.com/2020-coca-cola-energy-show-up/,True,False,False,True,False,True,False
+2020,Kia,https://superbowl-ads.com/2020-kia-tough-never-quits/,False,False,False,True,False,False,False
+2020,Hyundai,https://superbowl-ads.com/2020-hyundai-smaht-pahk/,True,True,False,True,False,True,False
+2020,Budweiser,https://superbowl-ads.com/2020-budweiser-typical-american/,False,True,True,True,True,False,False
+2010,Hyundai,https://superbowl-ads.com/hd-2010-super-bowl-commercial-new-hyundai-super-bowl-44-xliv-ad-hyundai-body-pass-2011-sonata/,False,True,True,False,False,False,False
+2010,Bud Light,https://superbowl-ads.com/hd-exclusive-bud-light-scientist-2010-superbowl-44-xliv-commercial-ad/,True,False,False,False,True,False,True
+2007,Budweiser,https://superbowl-ads.com/2007-budweiser-king-crab/,True,True,False,False,False,True,True
+2002,Budweiser,https://superbowl-ads.com/2002-budweiser-ground-zero-clydesdales-bow/,False,True,True,False,False,True,False
+2020,NFL,https://superbowl-ads.com/2020-nfl-next-100/,False,False,True,True,False,False,False
+2017,NFL,https://superbowl-ads.com/2017-nfl-super-bowl-51-li-tv-commercial-super-bowl-baby-legends/,False,True,False,False,False,False,False
+2005,Bud Light,https://superbowl-ads.com/2005-bud-light-parrot/,True,True,False,False,True,True,True
+2009,Pepsi,https://superbowl-ads.com/2009-pepsi-max-im-good/,True,False,False,False,True,False,False
+2004,Bud Light,https://superbowl-ads.com/2004-bud-light-frank/,True,True,False,False,False,True,True
+2020,Doritos,https://superbowl-ads.com/2020-doritos-the-cool-ranch-with-lil-nas-x-and-sam-elliott/,True,True,False,True,True,True,False
+2007,Bud Light,https://superbowl-ads.com/2007-bud-light-slap/,True,True,False,False,True,False,False
+2020,Pepsi,https://superbowl-ads.com/2020-pepsi-zero-sugar-done-right/,False,True,False,True,False,False,False
+2019,Hyundai,https://superbowl-ads.com/2019-hyundai-shopper-assurance-the-elevator-with-jason-bateman/,True,False,True,True,False,False,False
+2009,Budweiser,https://superbowl-ads.com/2009-budweiser-clydesdales-generations/,False,True,True,False,False,True,False
+2011,Kia,https://superbowl-ads.com/2011-kia-optima-one-epic-ride-super-bowl-xlv-commercial/,True,True,False,False,True,False,True
+2019,Doritos,https://superbowl-ads.com/2019-doritos-now-its-hot-with-chance-the-rapper-and-backstreet-boys/,False,True,False,True,False,False,False
+2019,Pepsi,https://superbowl-ads.com/2019-pepsi-more-than-ok/,True,True,False,True,False,False,True
+2013,Hyundai,https://superbowl-ads.com/video-2013-hyundai-sonata-turbo-super-bowl-xlvii-stuck/,True,True,False,False,True,True,False
+2019,NFL,https://superbowl-ads.com/2019-nfl-nfl100/,True,True,False,True,False,False,False
+2011,Coca-Cola,https://superbowl-ads.com/2011-coca-cola-border/,False,False,False,False,False,False,False
+2019,Pepsi,https://superbowl-ads.com/2019-pepsi-bubly-buble/,True,True,False,True,False,False,False
+2016,Hyundai,https://superbowl-ads.com/hyundai-2016-super-bowl-50-ad-chase/,True,False,False,False,True,True,False
+2010,Bud Light,https://superbowl-ads.com/hd-exclusive-stranded-budweiser-2010-super-bowl-44-xliv-commercial-ad/,True,False,False,False,False,False,False
+2000,E-Trade,https://superbowl-ads.com/2000-etrade-monkey-dance/,True,True,False,False,False,True,False
+2001,Bud Light,https://superbowl-ads.com/2001-bud-light-otto/,True,True,False,False,False,True,False
+2018,Doritos,https://superbowl-ads.com/2018-doritos-blaze-vs-mtn-dew-ice/,True,True,False,True,False,False,False
+2001,Budweiser,https://superbowl-ads.com/2001-budweiser-what-are-you-doing/,True,True,False,False,False,False,False
+2018,Coca-Cola,https://superbowl-ads.com/life-is-short-have-a-diet-coke-because-i-can-diet-coke/,False,True,False,True,False,False,False
+2013,Hyundai,https://superbowl-ads.com/video-hyundai-2013-super-bowl-xlvii-ad-epic-playdate/,False,False,False,False,False,True,False
+2004,Pepsi,https://superbowl-ads.com/2004-pepsi-bears-find-food/,True,False,False,False,False,True,False
+2018,Kia,https://superbowl-ads.com/2018-kia-stinger-steven-tyler-big-game-ad-feel-something-again/,False,False,False,True,False,False,False
+2018,Pepsi,https://superbowl-ads.com/2018_pepsi_this_is_the_pepsi/,False,True,True,True,False,False,False
+2018,NFL,https://superbowl-ads.com/touchdown-celebrations-to-come-nfl-super-bowl-lii-commercial/,True,True,False,True,False,False,False
+2010,E-Trade,https://superbowl-ads.com/hd-exclusive-e-trade-baby-tears-2010-superbowl-44-xliv-commercial-ad/,True,True,False,False,False,False,False
+2017,NFL,https://superbowl-ads.com/2017-nfl-super-bowl-51-li-tv-commercial-inside-lines/,False,True,True,True,False,False,False
+2000,E-Trade,https://superbowl-ads.com/2000-etrade-money-out-of-the-wazoo/,True,True,False,False,True,False,False
+2007,E-Trade,https://superbowl-ads.com/2007-etrade-one-finger/,True,False,True,False,False,False,False
+2000,Budweiser,https://superbowl-ads.com/2000-budweiser-whaasup-game/,True,True,False,False,False,False,False
+2013,Doritos,https://superbowl-ads.com/video-doritos-2013-super-bowl-xlvii-commercial-goat-for-sale/,True,True,False,False,False,True,False
+2013,Budweiser,https://superbowl-ads.com/video-budweiser-black-crown-2013-super-bowl-xlvii-ad-coronation/,False,True,False,False,False,False,True
+2007,Doritos,https://superbowl-ads.com/2007-doritos-live-the-favor/,True,True,False,False,True,False,True
+2009,Budweiser,https://superbowl-ads.com/2009-budweiser-clydesdale-plays-fetch/,True,True,True,False,False,True,False
+2012,E-Trade,https://superbowl-ads.com/2012-etrade-fatherhood/,True,False,False,False,False,False,False
+2019,Bud Light,https://superbowl-ads.com/2019-bud-light-medieval-barbers/,True,True,False,False,False,False,False
+2017,Kia,https://superbowl-ads.com/2017-kia-super-bowl-51-li-tv-commercial-heros-journey-starring-melissa-mccarthy/,True,False,False,True,True,True,False
+2007,Bud Light,https://superbowl-ads.com/2007-bud-light-but-he-has-bud-light/,True,True,False,False,True,False,False
+2011,Bud Light,https://superbowl-ads.com/2011-bud-light-dog-sitter/,True,True,False,False,False,True,False
+2016,Pepsi,https://superbowl-ads.com/pepsi-2016-super-bowl-50-ad-joy-pepsi/,False,False,False,True,False,False,False
+2009,Hyundai,https://superbowl-ads.com/2009-hyundai-angry-bosses/,True,True,False,False,False,False,False
+2011,Coca-Cola,https://superbowl-ads.com/2011-coca-cola-siege/,True,False,False,False,True,True,False
+2016,Hyundai,https://superbowl-ads.com/hyundai-2016-super-bowl-50-ad-ryanville/,True,True,False,True,False,True,True
+2009,Doritos,https://superbowl-ads.com/2009-doritos-new-flavor-pitch/,True,True,False,False,False,False,False
+2010,Doritos,https://superbowl-ads.com/hd-exclusive-doritos-samurai-2010-super-bowl-44-xliv-commercial-ad/,True,True,False,False,True,False,False
+2015,Doritos,https://superbowl-ads.com/2015-doritos-middle-seat/,True,False,False,False,False,False,True
+2007,Coca-Cola,https://superbowl-ads.com/2007-coca-cola-video-game/,False,True,True,False,True,True,False
+2019,Toyota,https://superbowl-ads.com/2019-toyota-supra-wizard/,False,True,False,False,False,False,False
+2002,Budweiser,https://superbowl-ads.com/2002-budweiser-how-ya-doin/,True,True,False,False,False,False,False
+2014,Coca-Cola,https://superbowl-ads.com/2014-coca-going-all-the-way/,True,False,False,False,False,False,False
+2004,Budweiser,https://superbowl-ads.com/2004-budweiser-referee/,True,False,False,False,False,False,False
+2016,Coca-Cola,https://superbowl-ads.com/coca-cola-mini-2016-super-bowl-50-ad-hulk-vs-ant-man/,True,True,False,True,True,False,False
+2015,Budweiser,https://superbowl-ads.com/2015-budweiser-clydesdale-beer-run/,True,True,False,False,True,True,False
+2016,Hyundai,https://superbowl-ads.com/hyundai-2016-super-bowl-50-ad-first-date/,True,False,False,True,False,False,False
+2001,Bud Light,https://superbowl-ads.com/2001-bud-light-pencil-pusher/,True,False,False,False,True,False,True
+2003,Bud Light,https://superbowl-ads.com/2003-bud-light-strongman/,True,True,False,False,True,False,False
+2000,Bud Light,https://superbowl-ads.com/2000-bud-light-hold-the-door/,True,True,False,False,True,False,False
+2018,Coca-Cola,https://superbowl-ads.com/2018-coca-cola-super-bowl-ad-wonder-us/,False,True,True,False,False,False,False
+2001,Pepsi,https://superbowl-ads.com/2001-pepsi-subway-miracle/,True,False,False,False,False,False,True
+2014,Doritos,https://superbowl-ads.com/2014-doritos-cowboy-kid/,True,True,False,False,True,True,False
+2016,Budweiser,https://superbowl-ads.com/budweiser-2016-super-bowl-50-ad-simply-put/,False,True,False,True,False,False,False
+2004,Budweiser,https://superbowl-ads.com/2004-budweiser-donkey/,False,True,True,False,False,True,False
+2015,Budweiser,https://superbowl-ads.com/budweiser-2015-super-bowl-xlix-ad-brewed-the-hard-way/,False,True,True,False,False,True,False
+2016,Kia,https://superbowl-ads.com/kia-optima-2016-super-bowl-50-ad-walken-closet/,True,False,False,True,False,False,False
+2017,Budweiser,https://superbowl-ads.com/2017-budweiser-super-bowl-51-li-tv-commercial-born-hard-way/,False,False,True,False,True,False,False
+2000,Budweiser,https://superbowl-ads.com/2000-budweiser-talking-dog/,True,False,False,False,False,True,False
+2009,Coca-Cola,https://superbowl-ads.com/2009-coca-cola-heist/,False,True,False,False,False,True,False
+2015,Doritos,https://superbowl-ads.com/doritos-2015-super-bowl-xlix-ad-when-pigs-fly/,True,True,True,False,False,True,False
+2004,Toyota,https://superbowl-ads.com/2004-toyota-revenge/,True,True,False,False,True,False,False
+2016,NFL,https://superbowl-ads.com/nfl-2016-super-bowl-50-ad-super-bowl-babies-choir/,False,False,True,True,False,False,False
+2017,Hyundai,https://superbowl-ads.com/2017-hyundai-super-bowl-51-li-tv-commercial-better-super-bowl/,False,False,True,False,False,False,False
+2012,Bud Light,https://superbowl-ads.com/2012-bud-light-rescue-dog/,True,True,False,False,False,True,True
+2008,Budweiser,https://superbowl-ads.com/2008-budweiser-dalmatian-trains-hank-for-team/,False,True,True,False,False,True,False
+2013,Hyundai,https://superbowl-ads.com/video-hyundai-2013-super-bowl-xlvii-ad-santafe-team/,True,True,False,False,True,True,False
+2010,Doritos,https://superbowl-ads.com/hd-exclusive-casket-funeral-doritos-2010-super-bowl-44-xliv-commercial-ad/,True,True,False,False,False,False,False
+2016,Bud Light,https://superbowl-ads.com/bud-light-2016-super-bowl-50-ad-the-bud-light-party/,True,True,True,True,False,True,False
+2019,Toyota,https://superbowl-ads.com/2019-toyota-toni-with-antoinette-harris/,False,True,False,False,False,False,False
+2009,Bud Light,https://superbowl-ads.com/2009-bud-light-meeting/,True,True,False,False,True,False,False
+2019,Budweiser,https://superbowl-ads.com/2019-budweiser-wind-never-felt-better/,False,False,False,False,False,True,False
+2003,Bud Light,https://superbowl-ads.com/2003-bud-light-yoga/,True,True,False,False,False,False,True
+2019,Coca-Cola,https://superbowl-ads.com/2019-coca-cola-a-coke-is-a-coke/,False,True,True,False,False,True,False
+2012,Hyundai,https://superbowl-ads.com/2012-hyundai-genesis-heart/,True,True,False,False,True,False,False
+2011,Hyundai,https://superbowl-ads.com/2011-hyundai-super-bowl-commercial-hypnotized-video/,True,False,False,False,False,False,False
+2015,Kia,https://superbowl-ads.com/2015-kia-sorento-the-perfect-getaway-with-pierce-brosnan/,True,True,False,True,True,True,True
+2014,Budweiser,https://superbowl-ads.com/2014-budweiser-a-heros-welcome/,False,False,True,False,False,True,False
+2007,Bud Light,https://superbowl-ads.com/2007-bud-light-rock-scissors-paper/,True,True,False,False,True,False,False
+2008,Hyundai,https://superbowl-ads.com/2008-hyundai-genesis-luxury/,False,True,False,False,False,False,False
+2010,NFL,https://superbowl-ads.com/2010-nfl-best-fans-on-the-planet/,False,False,True,False,False,False,False
+2005,Pepsi,https://superbowl-ads.com/2005-pepsi-song-in-a-bottle/,True,True,False,False,False,False,False
+2018,Budweiser,https://superbowl-ads.com/41891-2/,False,False,True,False,False,False,False
+2018,Bud Light,https://superbowl-ads.com/bud-light-the-bud-knight/,True,True,False,False,True,True,False
+2004,Bud Light,https://superbowl-ads.com/2004-bud-light-sleigh-ride/,True,False,False,False,True,True,True
+2002,Budweiser,https://superbowl-ads.com/2002-budweiser-anniversary-card/,True,False,False,False,False,False,False
+2006,Budweiser,https://superbowl-ads.com/2006-budweiser-stadium-crowd-wave/,True,True,False,False,False,False,False
+2014,Bud Light,https://superbowl-ads.com/2014-bud-light-up-for-whatever-2/,False,True,False,True,False,True,True
+2009,Coca-Cola,https://superbowl-ads.com/2009-coca-cola-avatar/,True,False,False,False,False,True,False
+2014,Bud Light,https://superbowl-ads.com/2014-bud-light-up-for-whatever-1/,True,True,False,True,False,False,True
+2003,Bud Light,https://superbowl-ads.com/2003-bud-light-third-arm/,True,True,False,False,False,False,True
+2014,Toyota,https://superbowl-ads.com/2014-toyota-highlander-no-room-for-boring/,True,True,False,True,False,True,False
+2009,Bud Light,https://superbowl-ads.com/2009-bud-light-skier/,True,True,False,False,True,False,True
+2014,Kia,https://superbowl-ads.com/2014-kia-the-truth/,False,False,False,True,True,False,False
+2014,Hyundai,https://superbowl-ads.com/2014-hyundai-elantra-nice/,True,True,False,True,True,False,True
+2013,Bud Light,https://superbowl-ads.com/video-bud-light-2013-super-bowl-xlvii-commercial-lucky-chair/,True,True,True,True,True,True,True
+2008,Bud Light,https://superbowl-ads.com/2008-bud-light-wheel-suck/,True,True,False,False,False,False,False
+2003,Budweiser,https://superbowl-ads.com/2003-budweiser-great-listener/,True,True,False,False,False,False,False
+2013,Bud Light,https://superbowl-ads.com/video-bud-light-2013-super-bowl-xlvii-ad-journey/,True,True,False,True,False,False,False
+2011,Doritos,https://superbowl-ads.com/2011-doritos-pug-attack/,True,True,False,False,True,True,False
+2005,Bud Light,https://superbowl-ads.com/2005-bud-light-skydiver/,True,False,False,False,False,False,False
+2005,Budweiser,https://superbowl-ads.com/2005-budweiser-tryouts/,True,False,False,False,False,True,False
+2014,Doritos,https://superbowl-ads.com/2014-doritos-time-machine/,True,True,False,False,False,True,False
+2008,Bud Light,https://superbowl-ads.com/2008-bud-light-wine-cheese-party/,True,False,False,False,False,False,False
+2012,Pepsi,https://superbowl-ads.com/2012-pepsi-kings-court/,False,True,False,True,False,False,False
+2012,Doritos,https://superbowl-ads.com/2012-doritos-mans-best-friend/,True,False,False,False,True,True,False
+2012,Toyota,https://superbowl-ads.com/2012-toyota-camry-its-reinvented/,True,True,False,False,True,True,True
+2016,Doritos,https://superbowl-ads.com/doritos-2016-super-bowl-50-ad-ultrasound/,True,True,False,False,False,False,False
+2002,Bud Light,https://superbowl-ads.com/2002-bud-light-falcon/,True,True,False,False,True,True,True
+2002,Bud Light,https://superbowl-ads.com/2002-bud-light-robobash/,True,False,False,False,True,False,False
+2013,E-Trade,https://superbowl-ads.com/video-etrade-baby-2013-super-bowl-xlvii-commercial-save-it/,True,True,False,False,False,True,False
+2008,Bud Light,https://superbowl-ads.com/2008-bud-light-breathe-fire/,True,True,False,False,True,True,False
+2012,Coca-Cola,https://superbowl-ads.com/2012-coca-cola-arghh-ny-bear/,False,True,False,False,False,True,False
+2004,Pepsi,https://superbowl-ads.com/2004-pepsi-jimi-hendrix/,True,True,False,False,False,False,False
+2010,Doritos,https://superbowl-ads.com/hd-exclusive-dog-shock-collar-doritos-commercial-super-bowl-44-2010-super-bowl-xliv/,True,True,False,False,True,True,False
+2012,Kia,https://superbowl-ads.com/2012-kia-optima-drive-the-dream-extended-version/,True,False,False,True,False,False,True
+2012,NFL,https://superbowl-ads.com/2012-nfl-timeline/,False,True,False,True,False,False,False
+2005,Bud Light,https://superbowl-ads.com/2005-bud-light-sharon/,True,True,False,False,False,False,True
+2010,Hyundai,https://superbowl-ads.com/hd-exclusive-2010-super-bowl-xliv-commercial-with-brett-favre-hyundai-commercial/,False,False,False,True,False,False,False
+2004,Bud Light,https://superbowl-ads.com/2004-bud-light-paintball/,True,True,False,False,True,False,False
+2008,Bud Light,https://superbowl-ads.com/2008-bud-light-x-ray-vision/,True,True,False,False,False,False,True
+2016,Toyota,https://superbowl-ads.com/pokemon-2016-super-bowl-50-ad-20-years-2/,True,False,False,False,True,False,False
+2006,Bud Light,https://superbowl-ads.com/2006-bud-light-magic-fridge/,True,True,False,False,False,False,False
+2007,Coca-Cola,https://superbowl-ads.com/2007-coca-cola-happiness-factory/,False,True,False,False,False,True,False
+2007,Budweiser,https://superbowl-ads.com/2007-budweiser-dalmatian/,False,False,False,False,True,True,False
+2013,Doritos,https://superbowl-ads.com/video-doritos-2013-super-bowl-xlvii-ad-fashionista-daddy/,True,True,False,False,False,False,False
+2010,Bud Light,https://superbowl-ads.com/hd-exclusive-bud-light-auto-tune-t-pain-2010-superbowl-44-xliv-commercial-ad/,True,True,False,True,False,False,False
+2009,Doritos,https://superbowl-ads.com/2009-doritos-power-of-the-crunch/,True,True,False,False,True,True,True
+2009,Coca-Cola,https://superbowl-ads.com/2009-coke-zero-mean-troy/,True,True,False,True,True,False,False
+2009,Pepsi,https://superbowl-ads.com/2009-pepsi-anthem/,False,False,True,True,True,False,False
+2001,E-Trade,https://superbowl-ads.com/2001-etrade-dot-com-ghost-town/,False,False,False,False,True,True,False
+2018,Bud Light,https://superbowl-ads.com/bud-light-ye-olde-pep-talk/,True,True,False,False,True,True,False
+2015,Doritos,https://superbowl-ads.com/2015-doritos-cheesy-pirates/,True,False,False,False,True,False,True
+2010,Kia,https://superbowl-ads.com/hd-exclusive-kias-big-game-commercial-2010-super-bowl-44-xliv-ad/,True,True,False,False,False,True,True
+2008,Doritos,https://superbowl-ads.com/2008-doritos-mouse-trap/,True,True,False,False,True,False,False
+2012,Coca-Cola,https://superbowl-ads.com/2012-coca-cola-superstition/,False,True,False,False,False,True,False
+2011,Hyundai,https://superbowl-ads.com/2011-hyundai-super-bowl-commercial-deprogramming-video/,False,False,False,False,False,True,False
+2008,Coca-Cola,https://superbowl-ads.com/2008-coca-cola-political-parties/,True,True,True,True,False,False,False
+2000,Bud Light,https://superbowl-ads.com/2000-bud-light-she-has-a-cat/,True,False,False,False,True,True,True
+2019,Kia,https://superbowl-ads.com/2020-kia-telluride-give-it-everything/,False,False,True,False,False,True,False
+2002,Bud Light,https://superbowl-ads.com/2002-bud-light-satin-sheets/,True,False,False,False,True,False,True
+2013,Kia,https://superbowl-ads.com/video-2013-kia-super-bowl-xlvii-commercial-space-babies/,True,False,False,False,False,True,True
+2008,Pepsi,https://superbowl-ads.com/2008-pepsi-every-sip-with-justin-timberlake/,True,False,False,True,True,False,True
+2019,Bud Light,https://superbowl-ads.com/2019-bud-light-special-delivery/,True,True,False,False,True,False,False
+2011,Hyundai,https://superbowl-ads.com/2011-hyundai-super-bowl-commercial-anachronistic-city-video/,False,False,False,False,False,False,False
+2008,Bud Light,https://superbowl-ads.com/2008-bud-light-language-of-love/,True,True,True,True,False,False,True
+2008,Bud Light,https://superbowl-ads.com/2008-bud-light-jackie-moon-will-ferrell/,True,True,False,True,False,False,True
+2010,E-Trade,https://superbowl-ads.com/hd-exclusive-e-trade-baby-girlfriend-2010-superbowl-44-xliv-commercial-ad/,True,True,False,False,False,False,True
+2013,Budweiser,https://superbowl-ads.com/video-budweiser-black-crown-2013-super-bowl-xlvii-ad-celebration/,False,True,False,False,False,False,True
+2001,Pepsi,https://superbowl-ads.com/2001-pepsi-roller-coaster/,True,True,False,False,False,False,True
+2018,Coca-Cola,https://superbowl-ads.com/diet-coke-twisted-mango-groove/,False,True,False,False,False,False,True
+2003,Bud Light,https://superbowl-ads.com/2003-bud-light-upside-down-clown/,True,True,False,False,False,False,False
+2011,Pepsi,https://superbowl-ads.com/2011-pepsi-max-love-hurts/,True,True,False,False,True,False,True
+2018,E-Trade,https://superbowl-ads.com/etrade-commercial-this-is-getting-old/,True,False,True,False,False,False,True
+2016,Budweiser,https://superbowl-ads.com/budweiser-2016-super-bowl-50-ad-not-backing/,False,True,True,False,False,True,False
+2008,Coca-Cola,https://superbowl-ads.com/2008-coca-cola-its-mine/,True,True,False,True,True,True,False
+2013,Kia,https://superbowl-ads.com/video-kia-forte-2013-super-bowl-xlvii-commercial-hot-bots/,True,True,False,False,True,False,True
+2014,Coca-Cola,https://superbowl-ads.com/2014-coca-cola-its-beautiful/,False,True,True,False,False,True,False
+2012,Budweiser,https://superbowl-ads.com/2012-budweiser-return-of-the-king/,False,True,True,False,False,True,False
+2004,Bud Light,https://superbowl-ads.com/2004-bud-light-fergus/,True,True,False,False,True,True,False
+2007,Bud Light,https://superbowl-ads.com/2007-bud-light-class-with-carlos-mencia/,True,True,False,True,False,False,False
+2007,Budweiser,https://superbowl-ads.com/2007-budweiser-don-shula-vs-jayz/,False,False,False,True,False,False,False
+2019,Kia,https://superbowl-ads.com/2019-kia-the-great-unknowns-what-if/,False,False,True,False,False,False,False
+2002,Budweiser,https://superbowl-ads.com/2002-budweiser-tushy/,True,True,False,False,False,False,True
+2010,E-Trade,https://superbowl-ads.com/hd-exclusive-e-trade-baby-first-class-2010-super-bowl-44-xliv-commercial-ad/,True,False,False,False,False,False,False
+2003,Bud Light,https://superbowl-ads.com/2003-bud-light-mother-in-law/,True,True,False,False,False,False,False
+2018,Toyota,https://superbowl-ads.com/toyota-2018-big-game-ad-one-team/,True,True,True,False,False,False,False
+2003,Budweiser,https://superbowl-ads.com/2003-budweiser-instant-replay/,True,True,False,False,False,True,False
+2013,Budweiser,https://superbowl-ads.com/video-budweiser-2013-super-bowl-xlvii-ad-the-clydesdales-brotherhood/,False,True,False,False,False,True,False
+2010,Budweiser,https://superbowl-ads.com/hd-exclusive-budweiser-body-bridge-2010-super-bowl-44-xliv-commercial-ad/,True,True,True,False,False,True,False
+2003,Bud Light,https://superbowl-ads.com/2003-bud-light-no-pets-allowed/,True,True,False,False,False,True,False
+2002,E-Trade,https://superbowl-ads.com/2002-etrade-monkey-musical/,True,True,False,False,False,True,True
+2006,Budweiser,https://superbowl-ads.com/2006-budweiser-on-the-roof/,True,True,False,False,True,False,False
+2012,Coca-Cola,https://superbowl-ads.com/2012-coca-cola-catch-ne-bear/,False,True,False,False,True,True,False
+2019,Bud Light,https://superbowl-ads.com/2019-bud-light-trojan-horse-occupants/,True,True,False,False,False,False,False
+2007,Toyota,https://superbowl-ads.com/2007-toyota-tundra-see-saw/,False,True,False,False,False,False,False
+2014,Hyundai,https://superbowl-ads.com/2014-hyundai-genesis-dads-sixth-sense/,True,False,False,False,True,False,True
+2006,Pepsi,https://superbowl-ads.com/2006-diet-pepsi-jackie-chan/,True,True,False,True,True,False,False
+2006,Pepsi,https://superbowl-ads.com/2006-diet-pepsi-brown-and-bubbly/,True,True,False,True,False,False,True
+2015,Pepsi,https://superbowl-ads.com/pepsi-2015-super-bowl-xlix-ad-halftime-touches-down/,False,True,False,False,False,True,False
+2012,Bud Light,https://superbowl-ads.com/2012-bud-light-platinum-factory/,False,True,False,False,False,False,False
+2009,Doritos,https://superbowl-ads.com/2009-doritos-crystal-ball/,True,True,False,False,True,False,False
+2006,Budweiser,https://superbowl-ads.com/2006-budweiser-streaker/,True,False,False,False,False,True,True
+2014,Bud Light,https://superbowl-ads.com/2014-bud-light-cool-twist/,False,True,False,False,False,False,False
+2005,Pepsi,https://superbowl-ads.com/2005-diet-pepsi-pdiddy/,True,True,False,True,False,False,True
+2005,Bud Light,https://superbowl-ads.com/2005-bud-light-cedric-stranded/,True,True,False,True,False,True,True
+2007,Bud Light,https://superbowl-ads.com/2007-bud-light-apes-plan/,True,True,False,False,False,True,False
+2005,Pepsi,https://superbowl-ads.com/2005-diet-pepsi-hot-guy/,True,False,False,True,False,False,True
+2015,Budweiser,https://superbowl-ads.com/2015-budweiser-lost-dog/,False,True,True,False,True,True,False
+2019,Bud Light,https://superbowl-ads.com/2019-bud-light-game-of-thrones-joust/,True,True,False,False,True,True,False
+2004,Bud Light,https://superbowl-ads.com/2004-bud-light-cedric-gets-massage/,True,True,False,True,False,False,True
+2003,Budweiser,https://superbowl-ads.com/2003-budweiser-roommate/,True,False,False,False,False,False,True
+2009,E-Trade,https://superbowl-ads.com/2009-etrade-talking-baby/,True,True,False,False,False,False,False
+2013,Pepsi,https://superbowl-ads.com/video-2013-pepsi-next-super-bowl-xlvii-commercial-party/,True,False,False,False,False,False,True
+2004,Budweiser,https://superbowl-ads.com/2004-budweiser-lipstick/,True,False,False,True,False,True,True
+2009,Hyundai,https://superbowl-ads.com/2009-hyundai-assurance-contract/,False,True,False,False,False,False,False
+2014,Budweiser,https://superbowl-ads.com/2014-budweiser-puppy-love/,False,False,True,False,False,True,False
+2003,Pepsi,https://superbowl-ads.com/2003-pepsi-twist-osbornes/,True,True,False,True,False,False,False
+2015,Coca-Cola,https://superbowl-ads.com/2015-coca-cola-make-it-happy/,False,False,False,False,False,False,False
+2003,NFL,https://superbowl-ads.com/2003-nfl-crazy-with-don-cheadle/,False,False,False,True,False,False,False
+2012,Doritos,https://superbowl-ads.com/2012-doritos-sling-baby/,True,True,False,False,False,False,False
+2002,Pepsi,https://superbowl-ads.com/2002-pepsi-generations-with-britney-spears/,False,True,False,True,False,False,True
+2002,Bud Light,https://superbowl-ads.com/2002-bud-light-cedric-advice/,True,True,False,True,True,False,True
+2000,Budweiser,https://superbowl-ads.com/2000-budweiser-whaasup/,True,True,False,False,False,False,False
+2001,Bud Light,https://superbowl-ads.com/2001-bud-light-cedric-the-entertainer/,True,False,False,True,False,False,True
+2013,Hyundai,https://superbowl-ads.com/video-2013-hyundai-genesis-super-bowl-xlvii-commercial/,False,True,False,False,False,False,False
+2015,Toyota,https://superbowl-ads.com/toyota-camry-2015-super-bowl-xlix-ad-my-bold-dad/,False,True,True,False,False,False,False
+2000,Budweiser,https://superbowl-ads.com/2000-budweiser-rex/,True,False,False,False,True,True,False
+2001,Doritos,https://superbowl-ads.com/2001-doritos-ali-landry/,True,True,False,True,False,False,True
+2016,Doritos,https://superbowl-ads.com/doritos-2016-super-bowl-50-ad-doritos-dogs/,True,True,False,False,False,True,False
+2008,Bud Light,https://superbowl-ads.com/2008-bud-light-ability-to-fly/,True,True,False,False,False,False,False
+2007,Doritos,https://superbowl-ads.com/2007-doritos-check-out-girl/,True,True,False,False,False,False,True
+2001,NFL,https://superbowl-ads.com/2001-nfl-perfect-day/,False,False,False,True,False,False,False
+2001,Pepsi,https://superbowl-ads.com/2001-pepsi-bob-dole/,True,False,True,True,False,True,True
+2014,NFL,https://superbowl-ads.com/nfl-now/,False,True,False,False,False,False,False
+2012,Budweiser,https://superbowl-ads.com/2012-budweiser-eternal-optimism/,False,True,True,False,False,True,True
+2001,Pepsi,https://superbowl-ads.com/2001-pepsi-kasparov-vs-pepsi-machine/,True,False,False,True,True,False,False
+2001,E-Trade,https://superbowl-ads.com/2001-etrade-security-guard/,True,False,False,False,True,False,False
+2001,Budweiser,https://superbowl-ads.com/2001-budweiser-nsync/,False,False,False,True,False,False,False
