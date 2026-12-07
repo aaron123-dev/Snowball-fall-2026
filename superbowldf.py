@@ -1,10 +1,10 @@
 import pandas as pd
+from roman import fromRoman
 
-# For superbowl.csv:
+# superbowl.csv (games)
 df = pd.read_csv("superbowl.csv")
 df["Date"] = pd.to_datetime(df["Date"], format="%b %d %Y")
 
-# clean the MVP column
 df["HOF"] = df["MVP"].str.endswith("+")
 df["MVP"] = df["MVP"].str.rstrip("+")
 df["MVP"] = df["MVP"].str.replace("MartinRandy", "Martin, Randy")
@@ -12,32 +12,40 @@ df["MVP"] = df["MVP"].str.replace("MartinRandy", "Martin, Randy")
 print(df.head())
 print(df.info())
 print(df.describe())
-print(df.isna().sum())    
+print(df.isna().sum())
 df = df.dropna()
 
 df.to_csv("superbowl_clean.csv", index=False)
 
-# For superbowl-ads.csv:
+# superbowl-ads.csv (ads)
 ads = pd.read_csv("superbowl-ads.csv")
 
-ads = ads.drop(columns="index")                            # duplicates row number
-ads["brand"] = ads["brand"].replace("Hynudai", "Hyundai")  # typo
-
+ads = ads.drop(columns="index")
+ads["brand"] = ads["brand"].replace("Hynudai", "Hyundai")
 
 print(ads.head())
 print(ads.info())
-print(ads.isna().sum())   
+print(ads.isna().sum())
 
 ads.to_csv("superbowl_ads_clean.csv", index=False)
 
-# For super-bowl-ratings.csv:
-ratings = pd.read_csv("super-bowl-ratings.csv", parse_dates=["date"])
+# sb.csv (viewership)
+sb = pd.read_csv("sb.csv", parse_dates=["date"])
 
-ratings = ratings.drop(columns="super_bowl")    # No need, redundant           
-ratings["avg_viewers_millions"] = ratings["average_viewers"] / 1_000_000
+print(sb.head(10))
+print(sb.info())
+print(sb.isna().sum())
 
-print(ratings.head())
-print(ratings.info())
-print(ratings.isna().sum()) 
+sb["super_bowl"] = sb["super_bowl"].map(
+    lambda v: int(v) if str(v).isdigit() else fromRoman(str(v))
+)
 
-ratings.to_csv("super_bowl_ratings_clean.csv", index=False)
+sb = sb.groupby("super_bowl", as_index=False).agg(
+    date=("date", "first"),
+    avg_viewers_millions=("avg_viewers_millions", "sum"),
+)
+
+print(sb.shape)
+print(sb.head())
+
+sb.to_csv("sb_clean.csv", index=False)
