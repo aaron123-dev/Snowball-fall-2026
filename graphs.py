@@ -89,9 +89,10 @@ plt.text(2001, 0.1, f"Slope = {model.coef_[0]:.4f}, R² = {model.score(x, y):.2f
 plt.title("Funny Super Bowl Ads: Trend and 2025 Prediction")
 plt.xlabel("Year")
 plt.ylabel("Share of ads that are funny")
+plt.xlim(1999, 2026)
 plt.ylim(0, 1.05)
 plt.xticks(range(2000, 2026, 2))
-plt.legend()
+plt.legend(loc = "lower left", bbox_to_anchor = (1.01, 1))
 plt.tight_layout()
 plt.show()
 
